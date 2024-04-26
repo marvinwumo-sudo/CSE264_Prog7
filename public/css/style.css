@@ -253,3 +253,79 @@ textarea {
 td {
   padding: 4px;
 }
+
+
+body {
+  background-image: url('../images/background.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#container {
+  display: flex;
+}
+
+#canvas-container {
+  width: 1000px;
+  overflow: auto;
+  float: left;
+  
+  
+}
+
+#canvas {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  gap: 10px;
+  padding: 20px;
+  width: 800px; 
+  height: 800px; 
+  background-color: rgba(256,256,256,0.5);
+}
+
+#leaderboard-container {
+ height: 300px; 
+  
+  float: left;
+  padding: 50px;
+}
+.table-responsive{
+  max-height: 300px; 
+  overflow-y: auto; 
+
+}
+
+#chat-container {
+  width: 400px;
+  height: 500px;
+  float: left;
+  padding: 50px;
+  align-items: flex-start;
+}
+.chat-wrapper {
+  width: 100%;
+  height: 500px;
+  background-color: yellow; 
+  padding: 10px;
+}
+.chat-messages {
+  max-height: 460px; 
+  overflow-y: auto; 
+
+  padding: 10px; 
+  
+}
+#message-input {
+  width: calc(100% - 70px); 
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+#send-button {
+  margin-left: 10px;
+}
+
+#login-container{
+  margin: 20px;
+}
