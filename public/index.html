@@ -25,10 +25,51 @@
 <body>
 
   <!-- Your contents -->
+  <div id="container">
+    <div id="canvas-container">
+      <canvas id="canvas" width="800" height="800"></canvas>
+    </div>
+    <div id="leaderboard-container">
+      <h2>Leaderboard</h2>
+      <div class="table-responsive">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Score</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <!-- Leaderboard rows  -->
+        </tbody>
+      </table>
+    </div>
+    </div>
+  
+
+    <div id="chat-container">
+      <div class="chat-wrapper">
+        <h2>Chat</h2>
+        <div id="chat-messages" class="chat-messages">
+          <!-- Chat messages  -->
+        </div>
+        
+      </div>
+      <input type="text" id="message-input">
+      <button id="send-button">Send</button>
+    </div>
+
+  <div id = "login-container">
+    <input type="text" id="username-input">
+    <button id="login-button">Login</button>
+  </div>
+</div>
 
   <script src="js/vendor/jquery.min.js" crossorigin="anonymous"></script>
   <script src="js/vendor/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="http://vesta.cse.lehigh.edu:3000/socket.io/socket.io.js"></script>
   <script src="js/script.js"></script>
+  
 </body>
 
 </html>
